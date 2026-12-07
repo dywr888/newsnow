@@ -486,6 +486,26 @@ export const originSources = {
       },
     },
   },
+  "rebang": {
+    name: "今日热榜",
+    color: "orange",
+    home: "https://rebang.today",
+    column: "china",
+    type: "hottest",
+    interval: Time.Common,
+    desc: "来自第三方网站: rebang.today 全网热榜聚合",
+    sub: {
+      today: {
+        title: "今日",
+      },
+      weekly: {
+        title: "本周",
+      },
+      monthly: {
+        title: "本月",
+      },
+    },
+  },
   "iqiyi": {
     name: "爱奇艺",
     column: "china",

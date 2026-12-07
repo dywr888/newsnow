@@ -565,6 +565,47 @@
     "interval": 1800000,
     "title": "热搜榜"
   },
+  "rebang": {
+    "redirect": "rebang-today",
+    "name": "今日热榜",
+    "type": "hottest",
+    "desc": "来自第三方网站: rebang.today 全网热榜聚合",
+    "column": "china",
+    "home": "https://rebang.today",
+    "color": "orange",
+    "interval": 1800000,
+    "title": "今日"
+  },
+  "rebang-today": {
+    "name": "今日热榜",
+    "type": "hottest",
+    "desc": "来自第三方网站: rebang.today 全网热榜聚合",
+    "column": "china",
+    "home": "https://rebang.today",
+    "color": "orange",
+    "interval": 1800000,
+    "title": "今日"
+  },
+  "rebang-weekly": {
+    "name": "今日热榜",
+    "type": "hottest",
+    "desc": "来自第三方网站: rebang.today 全网热榜聚合",
+    "column": "china",
+    "home": "https://rebang.today",
+    "color": "orange",
+    "interval": 1800000,
+    "title": "本周"
+  },
+  "rebang-monthly": {
+    "name": "今日热榜",
+    "type": "hottest",
+    "desc": "来自第三方网站: rebang.today 全网热榜聚合",
+    "column": "china",
+    "home": "https://rebang.today",
+    "color": "orange",
+    "interval": 1800000,
+    "title": "本月"
+  },
   "iqiyi": {
     "redirect": "iqiyi-hot-ranklist",
     "name": "爱奇艺",
